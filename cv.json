@@ -15,17 +15,17 @@
   "researchInterests": [
     {
       "title": "Carceral Studies & Decolonial Theory",
-      "description": "Focused on the \"carceral digital turn\" and the evolution of prisoner resistance. My research utilizes the American Prison Writing Archive (APWA) to center the lived experiences and \"shadow canons\" of incarcerated intellectuals, challenging state-sanctioned narratives of technological control."
+      "description": "My research investigates how incarcerated people resist digital surveillance and financial extraction inside U.S. prisons and jails. Across 3,713 essays in the American Prison Writing Archive (APWA), my dissertation pairs Structural Topic Modeling with close archival reading to show that captives diagnosed the shift toward fee-charging tablets and mail-scanning monopolies by 2016, three years before outside scholars documented a post-pandemic \"digital turn.\" I ground this analysis in Frantz Fanon's anticolonial psychiatry, Assata Shakur's praxis of contraband love, and Convict Criminology. From that standpoint, I examine 13,546 artworks in the Prison Creative Arts Project (PCAP) alongside real-time resistance on monitored jailhouse phone lines, hacked tablet firmware, contraband smartphones, and prison labor strikes."
     },
     {
       "title": "Critical Sociology & Social Thought",
-      "description": "Investigating the intersection of racial capitalism, surveillance, and epistemic authority. I draw on Stuart Hall, Frantz Fanon, and Karl Marx to theorize how carceral technologies—from electronic monitoring to digital communication platforms—reproduce colonial hierarchies and how these systems are contested from within."
+      "description": "I study the political economy of racial capitalism and surveillance inside modern corrections. Building on Stuart Hall's conjunctural analysis and Karl Marx's theory of surplus populations, my work formulates \"Carceral Tribute Extraction\" and \"technological lumpenproletarianization\" to explain how prison telecom monopolies drain commissary nutrition, subsidize interdiction hardware like Cellebrite and cellular jammers, and convert captive speech into proprietary AI training data. This critique informs my approach to Critical Digital Humanities, integrating Biko Agozino's committed objectivity. My computational pipeline applies OpenCLIP embeddings and quantized vision-language models (LLaVA) to map prisoner art archives and audit commercial machine vision biases."
     }
   ],
   "news": [
     {
-      "date": "December 2026",
-      "text": "Target defense for Ph.D. dissertation, <em>Love is Contraband: The Decolonial Technics of Prisoner Resistance</em>."
+      "date": "Spring 2027",
+      "text": "Target defense for Ph.D. dissertation, <em>The Decolonial Technics of Prisoner Resistance</em>."
     },
     {
       "date": "November 2026",
@@ -43,10 +43,10 @@
   "education": [
     {
       "degree": "Ph.D. in ASPECT (Alliance for Social, Political, Ethical, and Cultural Thought)",
-      "date": "Target Defense: December 2026",
+      "date": "Target Defense: Spring 2027",
       "institution": "Virginia Tech, Blacksburg, VA",
       "thesisLabel": "Dissertation",
-      "thesisTitle": "Love is Contraband: The Decolonial Technics of Prisoner Resistance",
+      "thesisTitle": "The Decolonial Technics of Prisoner Resistance",
       "committee": "Onwubiko Agozino (Chair), Sylvester Johnson (Northwestern), Max Stephenson, Robert Perdue"
     },
     {
